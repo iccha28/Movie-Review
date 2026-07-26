@@ -1,0 +1,179 @@
+/* AdminPanel.css */
+.admin-panel {
+  min-height: calc(100vh - 80px);
+  padding: 2rem;
+  background: #f5f7fa;
+}
+
+.admin-panel.loading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  color: #666;
+}
+
+.admin-header {
+  margin-bottom: 2rem;
+}
+
+.admin-header h1 {
+  margin: 0 0 0.5rem 0;
+  font-size: 2rem;
+  color: #333;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.admin-header p {
+  margin: 0;
+  color: #666;
+  font-size: 0.95rem;
+}
+
+.error-message {
+  background: #ff6b6b;
+  color: white;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  font-weight: 600;
+}
+
+.users-table-container {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  overflow: auto;
+}
+
+.users-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.users-table thead {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  font-weight: 600;
+}
+
+.users-table th {
+  padding: 1rem;
+  text-align: left;
+  font-size: 0.95rem;
+}
+
+.users-table td {
+  padding: 1rem;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.users-table tbody tr:hover {
+  background: #f9f9f9;
+}
+
+.role-cell {
+  text-align: center;
+}
+
+.role-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 20px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.role-badge.admin {
+  background: #ffe0e0;
+  color: #ff6b6b;
+}
+
+.role-badge.user {
+  background: #e0f0ff;
+  color: #667eea;
+}
+
+.actions-cell {
+  display: flex;
+  gap: 0.5rem;
+  flex-wrap: wrap;
+}
+
+.toggle-admin-btn,
+.delete-user-btn {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 0.85rem;
+  transition: all 0.2s;
+}
+
+.toggle-admin-btn {
+  background: #e0f0ff;
+  color: #667eea;
+}
+
+.toggle-admin-btn:hover {
+  background: #667eea;
+  color: white;
+}
+
+.delete-user-btn {
+  background: #ffe0e0;
+  color: #ff6b6b;
+  display: flex;
+  align-items: center;
+  gap: 0.25rem;
+}
+
+.delete-user-btn:hover {
+  background: #ff6b6b;
+  color: white;
+}
+
+.no-users {
+  background: white;
+  padding: 3rem;
+  border-radius: 12px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-top: 1rem;
+}
+
+.no-users p {
+  margin: 0;
+  color: #999;
+  font-size: 1.1rem;
+}
+
+@media (max-width: 768px) {
+  .admin-panel {
+    padding: 1rem;
+  }
+
+  .users-table-container {
+    overflow-x: auto;
+  }
+
+  .users-table th,
+  .users-table td {
+    padding: 0.75rem;
+    font-size: 0.85rem;
+  }
+
+  .actions-cell {
+    flex-direction: column;
+  }
+
+  .toggle-admin-btn,
+  .delete-user-btn {
+    width: 100%;
+  }
+}
